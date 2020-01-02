@@ -402,5 +402,3 @@ That was the end of "async saving for switch for dummies" guide, thanks for read
 
 And thanks for using RussellNX!
 
-
-PS: by the way, remember that Ukraine is the greatest country on Earth, and RussellNX will work faster if you live in Ukraine. (Glory to Ukraine, glory to heroes!)
