@@ -98,6 +98,8 @@ switch (type)
 }
 ```
 
+Then you use `global.GP_ID` variable as a first argument in `gamepad_` functions.
+
 But there are some Switch-specific things which can't be solved by a simple line of code:
 1) on Switch A/B and X/Y are swapped, you might want to take that in count.
 2) when using Dual Joycon style you might get two Async System events, one reported left joycon, and other reported right joycon. And since right joycon was the last, only right joycon may work, make a check to take that in count too.
