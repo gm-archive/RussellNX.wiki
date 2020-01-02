@@ -14,14 +14,22 @@ Self-explanatory. One or more Pro Controllers are connected to your Switch.
 ### switch_controller_handheld
 Again, simple. **Both** joycons are physically connected to your Switch.
 
+![](https://i.imgur.com/WUyUr3A.png)
+
 ### switch_controller_joycon_left
 Only one left joycon is connected to your Switch.
+
+![](https://i.imgur.com/j2MmPC6.png)
 
 ### switch_controller_joycon_right
 Only one right joycon is connected to your Switch.
 
+![](https://i.imgur.com/pGqEGSy.png)
+
 ### switch_controller_joycon_dual
 Both joycons are wirelessly (not physically) connected to your Switch.
+
+![](https://i.imgur.com/gzQynCC.png)
 
 Okay, styles explained, but that's not all, you also need to specify hold style for your joycons.
 
