@@ -11,6 +11,8 @@ First, you must understand which "style" your game needs, on Nintendo Switch the
 ### switch_controller_pro_controller
 Self-explanatory. One or more Pro Controllers are connected to your Switch.
 
+![](https://i.imgur.com/O5eACtK.png)
+
 ### switch_controller_handheld
 Again, simple. **Both** joycons are physically connected to your Switch.
 
