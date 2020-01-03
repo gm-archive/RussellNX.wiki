@@ -49,5 +49,6 @@ show_debug_message("Video freed!");
 ```
 
 That's it, not much information is available for now.
+Also, the video must be in mp4 H.264/265 format.
 
 Have a nice day!
