@@ -25,7 +25,7 @@ video_open("jmj.mp4");
 //jmj.mp4 is a video that was added to Included Files.
 
 video_set_volume(0.8);
-//sets current video's volume to 0.9 to make it a little bit quieter.
+//sets current video's volume to 0.8 to make it a little bit quieter.
 
 alarm[0] = ((4 * 60) + 3)+1) * room_speed;
 //this video's length is 4:03, I add an additional second just in case.
