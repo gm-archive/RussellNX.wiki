@@ -6,6 +6,8 @@ First page is called [Saving](https://github.com/nkrapivin/RussellNX/wiki/Saving
 
 Second page is called [Joycons](https://github.com/nkrapivin/RussellNX/wiki/Joycons) it explains how to properly initialize joycons and get gamepad input on Switch.
 
+Third page is called [Videos](https://github.com/nkrapivin/RussellNX/wiki/Videos) it explains how to play mp4 videos on Switch using GMS2.
+
 Stay tuned for more content!
 
 #MadeWithRussellNX ;)
