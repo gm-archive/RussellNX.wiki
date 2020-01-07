@@ -154,6 +154,7 @@ if (file_exists(FILE_NAME))
 	global.MeaningOfLife = file_text_read_string(file);
 	global.HowToStopBeingSoAnnoyingToYAL = file_text_read_string(file);
 	global.HelpMe = file_text_read_real(file);
+        file_text_close(file);
 	file = -1;
 	show_debug_message("scr_save(): Loading complete!");
 }
@@ -184,6 +185,7 @@ if (file_exists(FILE_NAME))
 	global.MeaningOfLife = file_text_read_string(file);
 	global.HowToStopBeingSoAnnoyingToYAL = file_text_read_string(file);
 	global.HelpMe = file_text_read_real(file);
+        file_text_close(file);
 	file = -1;
 	
 	show_debug_message("scr_save(): Loading complete!");
