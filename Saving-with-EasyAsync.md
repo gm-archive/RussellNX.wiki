@@ -18,7 +18,7 @@ And technically this is EasyAsync's documentation lul.
 3) Make an `Async Save / Load` event in a persistent object, and paste `eas_perform_async();`
 4) In the same persistent object in Game Start or Create (depends on your game) paste `eas_init(); eas_load();`
 5) Tweak `eas_define_group()` to your needs.
-6) IF YOU USE THIS EXTENSION IN GAMEMAKER STUDIO 2, FOR SWITCH, ADD `switch_save_data_commit();` to `eas_perform_async();` after `ds_map_read(global._eas_map, bufstr);` THIS IS IMPORTANT!!!
+6) IF YOU USE THIS EXTENSION IN GAMEMAKER STUDIO 2, FOR SWITCH, ADD `switch_save_data_commit();` IN SCRIPT `eas_perform_async();` after `ds_map_read(global._eas_map, bufstr);` THIS IS IMPORTANT!!!
 
 That should technically do the thing, but some tweaking may be required.
 
