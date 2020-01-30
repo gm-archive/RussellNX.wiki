@@ -42,6 +42,10 @@ Contains definitions for a buffer group, please tweak them to your needs!
 
 Other functions are just wrappers for regular ini_ file_ functions and aren't really interesting.
 
+
 Credits:
+
 me a neko(!) - meow.
+
+
 yal (dino-shaped one) - telling how file_bin_ stuff works.
