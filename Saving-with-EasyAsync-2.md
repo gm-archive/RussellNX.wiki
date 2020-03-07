@@ -1,4 +1,4 @@
-# Saving with EasyAsync
+# Saving with EasyAsync 2
 
 This page is dedicated to https://nkrapivindev.itch.io/easyasync
 
@@ -38,6 +38,14 @@ Only used in Async Save / Load event in `obj_easyasync`. Does the async handling
 ### eas_define_group()
 Contains definitions for a buffer group, which are used by `eas_load() eas_save()` scripts.
 
+## Special EasyAsync 2 variables
+
+### global.EAS_needasync
+Can be true or false, true if your platform requires to do saving asynchronously, false if not. Can be set manually for debugging purposes.
+
+### global.EAS_state
+Holds a value from enum `EASYASYNC_STATE` (look in `eas_init`), `IDLE` means EasyAsync does nothing for now (it's not `IDLE` only inside callback scripts), `SAVING` means a saving async event is in progress, `LOADING` means a loading async event is in progress, can be used in callback scripts to define behaviour.
+
 ## Callbacks
 Scripts `eas_load()` and `eas_save()` support an optional script argument.
 
@@ -46,6 +54,7 @@ This argument will be executed inside an Async Save / Load event, when it's righ
 For example `eas_load(scr_easyasync_callback)` will execute `scr_easyasync_callback` inside an Async event when the file was Loaded. You can check sample `scr_easyasync_callback` script to get more information on how to use callbacks.
 
 Other functions are  wrappers for regular ini_ file_ functions and aren't really interesting.
+
 
 ## Credits
 
