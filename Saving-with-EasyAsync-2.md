@@ -6,7 +6,7 @@ And technically this is EasyAsync's documentation lul.
 
 ### How to install EasyAsync into your game:
 
-1) Import into your project
+1) Import the GMEZ into your project
 2) Replace `ini_open` with `eas_ini_open`
    Replace `ini_close` with `eas_ini_close`
    Replace `file_` with `eas_file_`
@@ -15,11 +15,13 @@ And technically this is EasyAsync's documentation lul.
    Also, if you want to read something from program's directory, don't use `eas_` functions,
    as far as I know, reading stuff from program's directory synchronous way is allowed just fine.
    (especially when you do this at the Create/Game Start event, so it's just showing a black screen and you can't see if it freezes or not)
-3) Import `obj_easyasync` into your game and put it in first room.
-4) IF YOU USE THIS EXTENSION IN GAMEMAKER STUDIO 2, FOR SWITCH, ADD `switch_save_data_commit();` IN SCRIPT `eas_perform_async` after `eas_log("Save event OK");` line, THIS IS IMPORTANT!!!
-5) Change your settings in `eas_init` script after line `//Options`
 
-That should technically do the thing, but some tweaking may be required.
+3) Import `obj_easyasync` into your game and put it in first room.
+4) IF YOU USE THIS EXTENSION IN GAMEMAKER STUDIO 2, UNCOMMENT LINE `//switch_save_data_commit();` IN SCRIPT `eas_perform_async`, THIS IS IMPORTANT!!!
+5) Change settings in `eas_init` script after line `//Options` to your liking.
+6) If you want to debug asynchronous saving on PC, set `global.EAS_needasync` to true, (look in Special EasyAsync 2 variables for more info)
+
+That should technically do the thing, but some tweaking may be required, especially when you read something from `working_directory`.
 
 ## Special EasyAsync functions
 
