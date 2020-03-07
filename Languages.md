@@ -5,7 +5,7 @@ Meow, dear nekos! Today I'm gonna show you how to get current system language on
 
 First, you may ask, why not just use `os_get_language()`? Simple, it doesn't work. xD (just look at Undertale source code for reference)
 
-Second, Switch will return a language only if it exists in control.nacp (meaning you've ticked it as Supported and added an icon/name/publisher to it), it is not yet supported in RussellNX but a team of hard working cats are working on it!
+Second, Switch will return a language only if it exists in control.nacp (meaning you've ticked it as Supported and added an icon/name/publisher to it), ~~it is not yet supported in RussellNX but a team of hard working cats are working on it!~~ since RussellNX 1.3 it is now supported!
 
 Here's a simple script which will mimic the behaviour of `os_get_language` and this should be enough for most cases:
 ```
