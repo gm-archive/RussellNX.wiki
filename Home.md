@@ -4,9 +4,11 @@ In this wiki I will mostly explain `switch_` functions and stuff like Saving and
 
 First page is called [Saving](https://github.com/nkrapivin/RussellNX/wiki/Saving) it explains how to adapt your saving/loading stuff to Switch.
 
-Second page is called [Joycons](https://github.com/nkrapivin/RussellNX/wiki/Joycons) it explains how to properly initialize joycons and get gamepad input on Switch.
+If you use EasyAsync 2 extension, I think you'll be more interested in [Saving with EasyAsync 2](https://github.com/nkrapivin/RussellNX/wiki/Saving-with-EasyAsync-2) page.
 
-Third page is called [Videos](https://github.com/nkrapivin/RussellNX/wiki/Videos) it explains how to play mp4 videos on Switch using GMS2.
+Next page is called [Joycons](https://github.com/nkrapivin/RussellNX/wiki/Joycons) it explains how to properly initialize joycons and get gamepad input on Switch.
+
+Next page is called [Videos](https://github.com/nkrapivin/RussellNX/wiki/Videos) it explains how to play mp4 videos on Switch using GMS2.
 
 Stay tuned for more content!
 
