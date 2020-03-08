@@ -13,7 +13,7 @@ Here's a simple script which will mimic the behaviour of `os_get_language` and t
 if (os_type != os_switch) return os_get_language();
 else
 {
-    var _langstr = string(switch_get_desired_language()); // can be -1 (not string) if not ticked as supported.
+    var _langstr = string(switch_language_get_desired_language()); // can be -1 (not string) if not ticked as supported.
     var _langlen = string_length(_langstr);
     if (_langlen > 2) _langstr = string_delete(_langstr,2 + 1,_langlen); // Strip out region code, os_get_language() doesn't return a region code. ("en-US" -> "en")
     return _langstr;
