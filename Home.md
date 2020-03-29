@@ -8,7 +8,7 @@ If you use EasyAsync 2 extension, I think you'll be more interested in [Saving w
 
 Next page is called [Joycons](https://github.com/nkrapivin/RussellNX/wiki/Joycons) it explains how to properly initialize joycons and get gamepad input on Switch.
 
-Next page is called [Videos](https://github.com/nkrapivin/RussellNX/wiki/Videos) it explains how to play mp4 videos on Switch using GMS2.
+Next page is called [Videos](https://github.com/nkrapivin/RussellNX/wiki/Videos) it explains how to play mp4/mkv/webm videos on Switch using GMS2.
 
 Stay tuned for more content!
 
