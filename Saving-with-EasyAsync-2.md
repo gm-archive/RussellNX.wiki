@@ -59,6 +59,8 @@ This argument will be executed inside an Async Save / Load event, when it's righ
 
 For example `eas_load(scr_easyasync_callback)` will execute `scr_easyasync_callback` inside an Async event when the file was Loaded. You can check sample `scr_easyasync_callback` script to get more information on how to use callbacks.
 
+Callbacks are really useful when you port existing games that read something from save directory at Game Start, you can move the code that does that into an `eas_load()` callback.
+
 Other functions are  wrappers for regular ini_ file_ functions and aren't really interesting.
 
 
