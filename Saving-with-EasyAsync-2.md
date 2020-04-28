@@ -23,13 +23,8 @@ And technically this is EasyAsync's documentation lul.
 5) Change settings in `eas_init` script after line `//Options` to your liking.
 6) If you want to debug asynchronous saving on PC, set `global.EAS_needasync` to true, (look in Special EasyAsync 2 variables for more info) otherwise, EasyAsync will just call native GM functions and do practically nothing. (Please don't set `global.EAS_needasync` to `false` on consoles for obvious reasons)
 
-That should technically do the thing, but some tweaking may be required, especially when you read something from `working_directory`. If you mean your game's save directory by `working_directory`, just remove `working_directory` part from the path, if you mean your program's directory then:
+That should technically do the thing, but some tweaking may be required, especially when you read something from `working_directory`. If you mean your game's save directory by `working_directory`, just remove `working_directory` part from the path, if you mean your program's directory then don't use `eas_` functions for that.
 
-a) Don't use eas_ functions for that.
-
-or
-
-b) Use `program_directory`.
 
 
 ## Special EasyAsync functions
