@@ -88,6 +88,8 @@ To get this gamepad id we need to create Async System event (in your joycon obje
 var type = async_load[? "event_type"];
 var pad_index = async_load[? "pad_index"];
 
+// Please read 3) in a section below before copy&pasting this code.
+
 switch (type)
 {
 	case "gamepad discovered":
@@ -99,9 +101,9 @@ switch (type)
 	
 	case "gamepad lost":
 	{
-		global.GP_ID = -1;
-		// if pad index is -1, gamepad_ functions will do nothing, which is what we want since
-		// we lost our controller
+		// Switch guidelines say that here you should pause your game
+                // and display a little pop-up that waits for a controller.
+                // so we do *nothing here*
 		break;
 	}
 	default: break;
@@ -113,6 +115,7 @@ Then you use `global.GP_ID` variable as a first argument in `gamepad_` functions
 But there are some Switch-specific things which can't be solved by a simple line of code:
 1) on Switch A/B and X/Y are swapped, you might want to take that in count.
 2) when using Dual Joycon style you might get two Async System events, one reported left joycon, and other reported right joycon. And since right joycon was the last, only right joycon may work, make a check to take that in count too.
+3) sometimes when connecting Dual Joycons they come as *two* connection events, make a check or something to check if a gamepad was connected or disconnected twice.
 
 And that's it!
 
