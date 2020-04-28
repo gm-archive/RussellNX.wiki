@@ -4,7 +4,7 @@ This page is dedicated to https://nkrapivindev.itch.io/easyasync
 
 And technically this is EasyAsync's documentation lul.
 
-I suggest you to backup your main game project first before importing this extension.
+#### I suggest you to backup your main game project first before importing this extension.
 
 ### How to install EasyAsync into your game:
 
