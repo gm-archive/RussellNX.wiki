@@ -15,6 +15,9 @@ If you write your game from scratch, of course asynchronous is the better option
 
 But if you port someone's game (maybe even from GM7/8), they might use synchronous saving as it's simpler to do and works on PCs just fine.
 
+# I strongly suggest you to use EasyAsync 2 extension instead of reading all of this tbh.
+
+
 We're going to take a look at both methods of saving, adapted for switch, first, let's take a look at synchronous saving:
 
 ## Synchronous saving
@@ -105,15 +108,6 @@ Let's modify our `scr_save` script to take that in count!
 
 show_debug_message("scr_save(): Saving...");
 
-if (global.OSType == os_switch)
-{
-	show_debug_message("Mounting "+string(global.NXmainId)+"'s storage...");
-	switch_save_data_unmount();
-	switch_save_data_mount(global.NXmainId);
-	
-	//your basic saving stuff happens next...
-}
-
 if (file_exists(FILE_NAME)) file_delete(FILE_NAME);
 
 var file = file_text_open_write(FILE_NAME);
@@ -129,7 +123,6 @@ file = -1;
 if (global.OSType == os_switch)
 {
 	switch_save_data_commit();
-	switch_save_data_unmount();
 }
 
 show_debug_message("scr_save(): Saving complete!");
@@ -320,13 +313,6 @@ Okay, now `global.NXmainId` has our account id, let's take that in count in our 
 
 #macro FILE_NAME "save.dat"
 
-if (global.OSType == os_switch)
-{
-	show_debug_message("Mounting " + string(global.NXmainId) + "'s storage...");
-	switch_save_data_unmount();
-	switch_save_data_mount(global.NXmainId);
-}
-
 var map = ds_map_create();
 map[? "PName"] = global.PName;
 map[? "DinosaurCount"] = global.DinosaurCount;
@@ -386,13 +372,6 @@ To this
 ```
 /// @desc scr_async_load()
 //Loads our game but in a _modern_ way.
-
-if (global.OSType == os_switch)
-{
-	show_debug_message("Mounting " + string(global.NXmainId) + "'s storage...");
-	switch_save_data_unmount();
-	switch_save_data_mount(global.NXmainId);
-}
 
 global.LoadBuffer = buffer_create(1, buffer_grow, 1);
 global.LoadId = buffer_load_async(global.LoadBuffer, FILE_NAME, 0, -1);
