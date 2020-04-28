@@ -16,7 +16,7 @@ And technically this is EasyAsync's documentation lul.
 
    Also, if you want to read something from program's directory, don't use `eas_` functions,
    as far as I know, reading stuff from program's directory in a synchronous way is allowed just fine.
-   (especially when you do this at the Create/Game Start event, so it's just showing a black screen and you can't see if it freezes or not)
+   (especially when you do this at the Create/Game Start event, so it's just showing a black screen and you can't tell if it freezes or not)
 
 3) Import `obj_easyasync` into your game and put it in first room.
 4) IF YOU USE THIS EXTENSION IN GAMEMAKER STUDIO 2, UNCOMMENT LINE `//switch_save_data_commit();` IN SCRIPT `eas_perform_async`, THIS IS IMPORTANT!!!
