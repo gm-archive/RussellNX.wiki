@@ -15,7 +15,7 @@ And technically this is EasyAsync's documentation lul.
 
 
    Also, if you want to read something from program's directory, don't use `eas_` functions,
-   as far as I know, reading stuff from program's directory synchronous way is allowed just fine.
+   as far as I know, reading stuff from program's directory in a synchronous way is allowed just fine.
    (especially when you do this at the Create/Game Start event, so it's just showing a black screen and you can't see if it freezes or not)
 
 3) Import `obj_easyasync` into your game and put it in first room.
