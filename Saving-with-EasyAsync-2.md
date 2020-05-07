@@ -21,7 +21,7 @@ And technically this is EasyAsync's documentation lul.
 3) Import `obj_easyasync` into your game and put it in first room.
 4) IF YOU USE THIS EXTENSION IN GAMEMAKER STUDIO 2, UNCOMMENT LINE `//switch_save_data_commit();` IN SCRIPT `eas_perform_async`, THIS IS IMPORTANT!!!
 5) Change settings in `eas_init` script after line `//Options` to your liking.
-6) If you want to debug asynchronous saving on PC, set `global.EAS_needasync` to true, (look in Special EasyAsync 2 variables for more info) otherwise, EasyAsync will just call native GM functions and do practically nothing. (Please don't set `global.EAS_needasync` to `false` on consoles for obvious reasons)
+6) If you want to debug asynchronous saving on PC, set `global.EAS_needasync` to true right after calling `eas_init()`, (look in Special EasyAsync 2 variables for more info) otherwise, EasyAsync will just call native GM functions and do practically nothing. (Please don't set `global.EAS_needasync` to `false` on consoles for obvious reasons)
 
 That should technically do the thing, but some tweaking may be required, especially when you read something from `working_directory`. If you mean your game's save directory by `working_directory`, just remove `working_directory` part from the path, if you mean your program's directory then don't use `eas_` functions for that.
 
