@@ -1,5 +1,7 @@
 # Welcome to the RussellNX wiki!
 
+### Если вы из России, то вам лучше сюда [Дом](https://github.com/nkrapivin/RussellNX/wiki/Home-(Русский)).
+
 In this wiki I will mostly explain `switch_` functions and stuff like Saving and Joycon Handling for dummies. (plz yoyo don't kill me)
 
 First page is called [Saving](https://github.com/nkrapivin/RussellNX/wiki/Saving) it explains how to adapt your saving/loading stuff to Switch.
